@@ -2,7 +2,7 @@
 
 ## Current state
 
-Parked (recommended in the 2027-01-01 cleanup pass; pending the user's confirmation).
+Parked (confirmed by the user on 2027-01-01).
 
 - v1 is on `main` at `3471d37` (2026-12-26): Tetris, Pac-Man, a game menu, local leaderboards, and shared sound and haptics settings (Expo, React Native, TypeScript).
 - Automated checks pass (see `VALIDATION_REPORT.md`): typecheck, lint, 32 unit tests in 4 suites, and the iOS and Android bundle export.
@@ -21,7 +21,7 @@ When resumed: the analyst writes a short device test guide, then the user spends
 
 ## Waiting on
 
-The user: confirm parking. Nothing else blocks it.
+Nothing. The project is parked by choice.
 
 ## How to resume
 
